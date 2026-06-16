@@ -1,0 +1,9 @@
+{
+  "tasks": [],
+  "broadcastSetting": {
+    "enabled": true,
+    "timeOfDay": "18:30",
+    "voiceTemplate": "豆豆，今天还有 {{count}} 项待完成任务。先完成 {{homework}}。老师提醒：{{notices}}。",
+    "updatedAt": "2026-06-16T00:00:00.000Z"
+  }
+}
